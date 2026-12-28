@@ -1,6 +1,6 @@
 # Привет, я [nikivle](https://github.com/nikivle) 👋
 
-Делаю небольшие программы для себя и делюсь ими здесь. В основном это утилиты для повседневных задач на Windows.
+Делаю небольшие программы для себя и делюсь ими здесь. 
 
 <img align="left" src="https://raw.githubusercontent.com/nikivle/shutdown-timer/v1.2.0/src/mark.png" width="54" height="54" alt="">
 
