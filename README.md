@@ -8,7 +8,7 @@
 
 Windows 10 и 11 · C# · Русский интерфейс
 
-Собирает значки рабочего стола в группы по задачам. Можно сравнить 12 раскладок, перетащить всю группу за название и вернуть прежние позиции значков из снимка.
+Объединяет значки на рабочем столе в группы по задачам. Можно сравнить 12 раскладок, перетащить всю группу за название и вернуть прежние позиции значков из снимка. Для меню «Пуск» и панели задач «Полка» экспортирует макеты, которые можно применить через политики Windows.
 
 [Скачать программу](https://github.com/nikivle/polka/releases/latest) · [Посмотреть исходники](https://github.com/nikivle/polka)
 
@@ -28,7 +28,7 @@ Windows 10 и 11 · C# · 13 языков · MIT
 
 Windows 10 и 11 · Debian · Ubuntu · CachyOS · C# и Python
 
-Снимает экран, окно или область и записывает видео с системным звуком. Поставьте метку во время записи, а в редакторе нажмите **«Клип ± 5 с»**. Программа выделит по пять секунд до и после метки.
+Скриншотер и программа для записи видео с экрана. Можно захватить весь экран, отдельное окно или выбранную область и записать системный звук. Поставьте метку во время записи, а в редакторе нажмите **«Клип ± 5 с»**. Программа выделит по пять секунд до и после метки.
 
 [Скачать программу](https://github.com/nikivle/kadr/releases) · [Инструкция](https://github.com/nikivle/kadr#readme)
 
@@ -48,7 +48,7 @@ Windows 10 и 11 · Debian · Ubuntu · CachyOS · Python · MIT
 
 I build small tools for everyday tasks and share them here.
 
-[**Polka**](https://github.com/nikivle/polka) groups Windows desktop icons by task. Preview 12 layouts, drag a whole group by its label and restore saved icon positions. The interface is in Russian.
+[**Polka**](https://github.com/nikivle/polka) groups Windows desktop icons by task and exports Start menu and taskbar layouts for use with Windows policies. Preview 12 layouts, drag a whole group by its label and restore saved icon positions. The interface is in Russian.
 
 [Download](https://github.com/nikivle/polka/releases/latest) · [Source code](https://github.com/nikivle/polka)
 
@@ -56,7 +56,7 @@ I build small tools for everyday tasks and share them here.
 
 [Download](https://github.com/nikivle/shutdown-timer/releases/latest) · [Source code](https://github.com/nikivle/shutdown-timer) · [MIT license](https://github.com/nikivle/shutdown-timer/blob/main/LICENSE)
 
-[**Kadr**](https://github.com/nikivle/kadr) takes screenshots and records video with system audio on Windows and Linux. Mark a moment as you record, then save the five seconds on either side of it as a clip.
+[**Kadr**](https://github.com/nikivle/kadr) is a screenshot tool and screen recorder for Windows and Linux. Capture the full screen, a window or a selected area, and record video with system audio. Mark a moment as you record, then save the five seconds on either side of it as a clip.
 
 [Download](https://github.com/nikivle/kadr/releases) · [User guide in Russian](https://github.com/nikivle/kadr#readme)
 
