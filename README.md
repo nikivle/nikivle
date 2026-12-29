@@ -2,7 +2,7 @@
 
 Делаю небольшие программы для себя и делюсь ими здесь. 
 
-<img align="left" src="https://raw.githubusercontent.com/nikivle/polka/156a7c48544a67319afe20984349a6d874ff1ace/images/polka.png" width="54" height="54" alt="">
+<img align="left" src="https://raw.githubusercontent.com/nikivle/polka/main/images/polka.png" width="54" height="54" alt="">
 
 ### [Полка](https://github.com/nikivle/polka/blob/main/README.ru.md)
 
