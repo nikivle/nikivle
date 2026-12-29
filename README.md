@@ -28,7 +28,7 @@ Windows 10 и 11 · C# · 13 языков · MIT
 
 Windows 10 и 11 · Debian · Ubuntu · CachyOS · C# и Python
 
-Скриншотер и программа для записи видео с экрана. Можно захватить весь экран, отдельное окно или выбранную область и записать системный звук. Поставьте метку во время записи, а в редакторе нажмите **«Клип ± 5 с»**. Программа выделит по пять секунд до и после метки.
+Скриншотер и программа для записи видео с экрана. Чтобы сделать снимок в полноэкранной игре на Windows, нажмите **F8**. Открывать «Ножницы» и выделять область не нужно. Можно захватить весь экран, отдельное окно или выбранную область и записать системный звук. Поставьте метку во время записи, а в редакторе нажмите **«Клип ± 5 с»**. Программа выделит по пять секунд до и после метки.
 
 [Скачать программу](https://github.com/nikivle/kadr/releases) · [Инструкция](https://github.com/nikivle/kadr#readme)
 
@@ -56,7 +56,7 @@ I build small tools for everyday tasks and share them here.
 
 [Download](https://github.com/nikivle/shutdown-timer/releases/latest) · [Source code](https://github.com/nikivle/shutdown-timer) · [MIT license](https://github.com/nikivle/shutdown-timer/blob/main/LICENSE)
 
-[**Kadr**](https://github.com/nikivle/kadr) is a screenshot tool and screen recorder for Windows and Linux. Capture the full screen, a window or a selected area, and record video with system audio. Mark a moment as you record, then save the five seconds on either side of it as a clip.
+[**Kadr**](https://github.com/nikivle/kadr) is a screenshot tool and screen recorder for Windows and Linux. In a full-screen game on Windows, press **F8** to capture the screen without opening Snipping Tool or selecting an area. Capture the full screen, a window or a selected area, and record video with system audio. Mark a moment as you record, then save the five seconds on either side of it as a clip.
 
 [Download](https://github.com/nikivle/kadr/releases) · [User guide in Russian](https://github.com/nikivle/kadr#readme)
 
