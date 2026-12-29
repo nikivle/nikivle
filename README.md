@@ -6,7 +6,7 @@
 
 ### [Полка](https://github.com/nikivle/polka/blob/main/README.ru.md)
 
-Windows 10 и 11 · C# · Русский интерфейс
+Windows 10 и 11 · C# · Русский интерфейс · MIT
 
 Группирует значки рабочего стола по задачам. Сравните 12 раскладок, распределите группы по мониторам и сохраните отдельные профили для работы и игр. Часто используемые ярлыки можно добавить в «Избранное». Для меню «Пуск» и панели задач есть экспорт макетов для политик Windows.
 
@@ -26,7 +26,7 @@ Windows 10 и 11 · Debian · Ubuntu · CachyOS · C# и Python · 13 языко
 
 ### [Кадр](https://github.com/nikivle/kadr)
 
-Windows 10 и 11 · Debian · Ubuntu · CachyOS · C# и Python
+Windows 10 и 11 · Debian · Ubuntu · CachyOS · C# и Python · MIT
 
 Скриншотер и программа для записи видео с системным звуком. Можно захватить весь экран, окно или область. В полноэкранной игре на Windows нажмите **F8**. «Кадр» сохранит снимок в папку и скопирует его в буфер обмена. Чтобы быстро вырезать фрагмент видео, поставьте метку во время записи и выберите **«Клип ± 5 с»** в редакторе.
 
@@ -50,7 +50,7 @@ I build small tools for Windows and Linux. Here’s what each one does and where
 
 [**Polka**](https://github.com/nikivle/polka) groups Windows desktop icons by task. Compare 12 layouts, arrange groups across monitors and save separate profiles for work and gaming. Add shortcuts to Favorites or export Start menu and taskbar layouts for Windows policies. The interface is in Russian.
 
-[Download](https://github.com/nikivle/polka/releases/latest) · [Source code](https://github.com/nikivle/polka)
+[Download](https://github.com/nikivle/polka/releases/latest) · [Source code](https://github.com/nikivle/polka) · [MIT license](https://github.com/nikivle/polka/blob/main/LICENSE)
 
 [**Shutdown Timer**](https://github.com/nikivle/shutdown-timer) can shut down, restart, lock, suspend or hibernate your PC on Windows and Linux. Set a countdown, pick a time or choose days of the week. Add 15 minutes or skip the next event without changing your weekly schedule. The interface is available in 13 languages.
 
@@ -58,7 +58,7 @@ I build small tools for Windows and Linux. Here’s what each one does and where
 
 [**Kadr**](https://github.com/nikivle/kadr) takes screenshots and records your screen with system audio on Windows and Linux. In a full-screen game on Windows, press **F8** to save a screenshot and copy it to the clipboard. Mark a moment while recording to save a clip with five seconds on either side.
 
-[Download](https://github.com/nikivle/kadr/releases) · [User guide in Russian](https://github.com/nikivle/kadr#readme)
+[Download](https://github.com/nikivle/kadr/releases) · [User guide in Russian](https://github.com/nikivle/kadr#readme) · [MIT license](https://github.com/nikivle/kadr/blob/main/LICENSE)
 
 [**FreezeScope**](https://github.com/nikivle/freezescope) helps you investigate intermittent freezes on Windows and Linux. Start recording before the next freeze. Once the desktop responds again, look up the time in the local archive to see which processes were using CPU and memory.
 
